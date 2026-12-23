@@ -20,7 +20,7 @@
 ## 方法一：只用圖片模板（最簡單）
 
 ### 第 1 步：打開模板
-👉 **點這裡：[打開美業輪播模板](https://a384229.github.io/beauty-carousel-zh/)**
+👉 **點這裡：[打開美業輪播模板](https://a384229.github.io/beauty-carousel-zh/assets/templates.html)**
 
 建議用**電腦**打開，畫面比較大，比較好改。
 打開後會看到 18 張圖，往下滑就能看到全部。
