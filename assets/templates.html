@@ -12,6 +12,7 @@
 body{margin:0;background:#EDE7E1;color:#2B2320;font:16px/1.55 'Noto Sans TC',sans-serif}
 header{padding:28px 20px 8px;max-width:1240px;margin:auto}
 @media(max-width:400px){:root{--s:.28}}
+.guide{margin:12px 0 8px;padding-left:1.6em;font-size:20px;line-height:1.8}.guide b{color:#A0645C}.tip{font-size:17px;color:#6E5A53;margin:4px 0 12px}
 h1.top{margin:0 0 6px;font:700 34px/1.15 'Noto Serif TC',serif}
 .bar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin:14px 0}
 .bar label{display:flex;gap:8px;align-items:center}
@@ -36,7 +37,12 @@ figcaption .dl{margin-left:auto;min-height:36px;font-size:14px}
 <body>
 <header>
 <h1 class="top">美業輪播模板</h1>
-<p>點文字直接改字，點照片框換成自己的照片，改好按「下載 PNG」。實際尺寸 1080×1350（IG／FB 4:5）。</p>
+<ol class="guide">
+<li><b>改字</b>：用滑鼠點一下圖片上的字，像打 Word 一樣直接刪掉、打新的字。</li>
+<li><b>換照片</b>：點一下寫著「作品照」的灰色框框，選電腦或手機裡的照片。</li>
+<li><b>存成圖片</b>：改好後，按那張圖上方的「下載 PNG」，圖片會存到「下載」資料夾，就能拿去 IG、FB 發。</li>
+</ol>
+<p class="tip">小提醒：改錯了不用怕，重新整理網頁就會回到原本的樣子（但改好的字也會不見，記得先下載）。字太多被切到，就刪短一點。</p>
 <div class="bar">
 <div class="tabs" role="group" aria-label="風格"><button type="button" data-f="all" aria-pressed="true">全部</button> <button type="button" data-f="B01" aria-pressed="false">B01 柔霧奶茶</button> <button type="button" data-f="B02" aria-pressed="false">B02 瑞士極簡</button></div>
 <label for="c1">B01 主色 <input type="color" id="c1" value="#A0645C"></label>
