@@ -23,7 +23,7 @@
 👉 **點這裡：[打開美業輪播模板](https://a384229.github.io/beauty-carousel-zh/assets/templates.html)**
 
 建議用**電腦**打開，畫面比較大，比較好改。
-打開後會看到 18 張圖，往下滑就能看到全部。
+打開後會看到 17 張圖，往下滑就能看到全部。
 
 ### 第 2 步：改字
 用滑鼠**點一下圖片上的字**，就可以像打 Word 一樣，刪掉、打上你自己的字。
@@ -117,7 +117,7 @@ Claude 可能會先問你 2、3 個問題，例如店名、想推什麼，照實
 | references/topics.md | 保養、美甲、霧眉各 10 個題目 |
 | references/captions.md | 貼文說明文字 6 段公式與範例 |
 | references/compliance.md | 法規用語自查 |
-| assets/templates.html | 18 張可編輯模板（香檳金＋奶油白：B01 香檳柔霧、B02 香檳奶油） |
+| assets/templates.html | 17 張可編輯模板（香檳金＋奶油白：B01 香檳柔霧、B02 香檳奶油） |
 
 Claude Code 使用者：把 zip 解開，資料夾放到 `~/.claude/skills/beauty-carousel-zh/`。
 
